@@ -1,0 +1,78 @@
+{
+ "flows_total": 27520260,
+ "n_hosts": 19555,
+ "categories": [
+  "Benign",
+  "Backdoor",
+  "ddos",
+  "dos",
+  "injection",
+  "mitm",
+  "password",
+  "ransomware",
+  "scanning",
+  "xss"
+ ],
+ "splits": {
+  "train": {
+   "flows": 19264182,
+   "attack": 5618955,
+   "attack_rate": 0.29167887844913426,
+   "hosts_active": 14540,
+   "t_start": 1556028590618,
+   "t_end": 1556248669558,
+   "per_category": {
+    "Benign": 13645227,
+    "Backdoor": 0,
+    "ddos": 3674745,
+    "dos": 203456,
+    "injection": 381777,
+    "mitm": 0,
+    "password": 0,
+    "ransomware": 0,
+    "scanning": 1358977,
+    "xss": 0
+   }
+  },
+  "val": {
+   "flows": 4128039,
+   "attack": 3253298,
+   "attack_rate": 0.7880976899685298,
+   "hosts_active": 5582,
+   "t_start": 1556248669561,
+   "t_end": 1556353755988,
+   "per_category": {
+    "Benign": 874741,
+    "Backdoor": 0,
+    "ddos": 466511,
+    "dos": 0,
+    "injection": 0,
+    "mitm": 0,
+    "password": 1594777,
+    "ransomware": 0,
+    "scanning": 0,
+    "xss": 1192010
+   }
+  },
+  "test": {
+   "flows": 4128039,
+   "attack": 1855793,
+   "attack_rate": 0.4495580104742227,
+   "hosts_active": 1516,
+   "t_start": 1556353755995,
+   "t_end": 1556549155177,
+   "per_category": {
+    "Benign": 2272246,
+    "Backdoor": 203384,
+    "ddos": 0,
+    "dos": 0,
+    "injection": 0,
+    "mitm": 6013,
+    "password": 0,
+    "ransomware": 3971,
+    "scanning": 0,
+    "xss": 1642425
+   }
+  }
+ }
+}

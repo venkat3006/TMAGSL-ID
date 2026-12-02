@@ -1,0 +1,918 @@
+  Source-host rule (diagnostic) seed=0: F1=0.9323 AUC=0.9370 AP=0.9221 time=0s
+[12:06:39] TMAGSL-ID seed 1000
+    epoch 1: loss 0.6525 val_ap 0.9275 val_f1 0.9536 t=24s
+    epoch 2: loss 0.2572 val_ap 0.9441 val_f1 0.9603 t=47s
+    epoch 3: loss 0.2258 val_ap 0.9506 val_f1 0.9617 t=70s
+    epoch 4: loss 0.2157 val_ap 0.9520 val_f1 0.9621 t=93s
+    epoch 5: loss 0.2102 val_ap 0.9598 val_f1 0.9619 t=116s
+    epoch 6: loss 0.2056 val_ap 0.9611 val_f1 0.9609 t=140s
+    epoch 7: loss 0.2033 val_ap 0.9607 val_f1 0.9608 t=163s
+    epoch 8: loss 0.2004 val_ap 0.9612 val_f1 0.9609 t=186s
+    epoch 9: loss 0.1987 val_ap 0.9621 val_f1 0.9602 t=209s
+    epoch 10: loss 0.1964 val_ap 0.9637 val_f1 0.9610 t=232s
+    epoch 11: loss 0.1943 val_ap 0.9634 val_f1 0.9607 t=255s
+    epoch 12: loss 0.1932 val_ap 0.9626 val_f1 0.9606 t=278s
+    epoch 13: loss 0.1926 val_ap 0.9617 val_f1 0.9605 t=302s
+  TMAGSL-ID seed=1000: F1=0.9795 AUC=0.9892 AP=0.9835 time=302s
+[12:12:31] Fixed-uniform fusion seed 1000
+    epoch 1: loss 0.6241 val_ap 0.9246 val_f1 0.9512 t=24s
+    epoch 2: loss 0.2608 val_ap 0.9500 val_f1 0.9604 t=47s
+    epoch 3: loss 0.2266 val_ap 0.9543 val_f1 0.9604 t=70s
+    epoch 4: loss 0.2159 val_ap 0.9526 val_f1 0.9595 t=93s
+    epoch 5: loss 0.2111 val_ap 0.9555 val_f1 0.9592 t=116s
+    epoch 6: loss 0.2061 val_ap 0.9528 val_f1 0.9592 t=140s
+  Fixed-uniform fusion seed=1000: F1=0.9743 AUC=0.9882 AP=0.9796 time=140s
+[12:15:37] TMAGSL-ID (hard rewiring) seed 1000
+    epoch 1: loss 0.6941 val_ap 0.9220 val_f1 0.9530 t=24s
+    epoch 2: loss 0.2703 val_ap 0.9552 val_f1 0.9598 t=48s
+    epoch 3: loss 0.2291 val_ap 0.9537 val_f1 0.9602 t=72s
+    epoch 4: loss 0.2175 val_ap 0.9552 val_f1 0.9609 t=96s
+    epoch 5: loss 0.2121 val_ap 0.9475 val_f1 0.9606 t=124s
+    epoch 6: loss 0.2069 val_ap 0.9459 val_f1 0.9599 t=152s
+    epoch 7: loss 0.2037 val_ap 0.9460 val_f1 0.9598 t=177s
+  TMAGSL-ID (hard rewiring) seed=1000: F1=0.9730 AUC=0.9903 AP=0.9815 time=177s
+[12:19:28] Multi-view, fixed graph (no GSL) seed 1000
+    epoch 1: loss 0.6331 val_ap 0.9176 val_f1 0.9546 t=22s
+    epoch 2: loss 0.2547 val_ap 0.9436 val_f1 0.9595 t=43s
+    epoch 3: loss 0.2223 val_ap 0.9373 val_f1 0.9593 t=63s
+    epoch 4: loss 0.2122 val_ap 0.9362 val_f1 0.9593 t=84s
+    epoch 5: loss 0.2063 val_ap 0.9398 val_f1 0.9595 t=103s
+  Multi-view, fixed graph (no GSL) seed=1000: F1=0.9742 AUC=0.9924 AP=0.9839 time=103s
+[12:21:53] E-GraphSAGE seed 1000
+    epoch 1: loss 0.5951 val_ap 0.9159 val_f1 0.9512 t=11s
+    epoch 2: loss 0.2428 val_ap 0.9281 val_f1 0.9593 t=21s
+    epoch 3: loss 0.2168 val_ap 0.9479 val_f1 0.9602 t=32s
+    epoch 4: loss 0.2073 val_ap 0.9528 val_f1 0.9611 t=44s
+    epoch 5: loss 0.2019 val_ap 0.9585 val_f1 0.9611 t=55s
+    epoch 6: loss 0.1978 val_ap 0.9611 val_f1 0.9611 t=66s
+    epoch 7: loss 0.1947 val_ap 0.9605 val_f1 0.9608 t=77s
+    epoch 8: loss 0.1923 val_ap 0.9640 val_f1 0.9609 t=88s
+    epoch 9: loss 0.1908 val_ap 0.9633 val_f1 0.9605 t=99s
+    epoch 10: loss 0.1884 val_ap 0.9622 val_f1 0.9602 t=110s
+    epoch 11: loss 0.1869 val_ap 0.9608 val_f1 0.9598 t=122s
+  E-GraphSAGE seed=1000: F1=0.9718 AUC=0.9930 AP=0.9880 time=122s
+[12:24:28] GAT seed 1000
+    epoch 1: loss 0.7077 val_ap 0.9203 val_f1 0.9327 t=14s
+    epoch 2: loss 0.2508 val_ap 0.9347 val_f1 0.9569 t=26s
+    epoch 3: loss 0.2219 val_ap 0.9428 val_f1 0.9586 t=38s
+    epoch 4: loss 0.2120 val_ap 0.9435 val_f1 0.9599 t=51s
+    epoch 5: loss 0.2079 val_ap 0.9456 val_f1 0.9601 t=63s
+    epoch 6: loss 0.2036 val_ap 0.9493 val_f1 0.9602 t=77s
+    epoch 7: loss 0.2015 val_ap 0.9463 val_f1 0.9601 t=89s
+    epoch 8: loss 0.1991 val_ap 0.9463 val_f1 0.9608 t=101s
+    epoch 9: loss 0.1975 val_ap 0.9467 val_f1 0.9605 t=117s
+  GAT seed=1000: F1=0.9705 AUC=0.9937 AP=0.9892 time=117s
+[12:26:58] MV-IDGL-style (4 views) seed 1000
+    epoch 1: loss 0.6534 val_ap 0.9264 val_f1 0.9522 t=36s
+    epoch 2: loss 0.2595 val_ap 0.9533 val_f1 0.9598 t=73s
+    epoch 3: loss 0.2227 val_ap 0.9540 val_f1 0.9599 t=109s
+    epoch 4: loss 0.2125 val_ap 0.9497 val_f1 0.9602 t=144s
+    epoch 5: loss 0.2067 val_ap 0.9537 val_f1 0.9600 t=179s
+    epoch 6: loss 0.2019 val_ap 0.9542 val_f1 0.9602 t=215s
+    epoch 7: loss 0.1993 val_ap 0.9562 val_f1 0.9601 t=250s
+    epoch 8: loss 0.1965 val_ap 0.9583 val_f1 0.9606 t=285s
+    epoch 9: loss 0.1942 val_ap 0.9601 val_f1 0.9606 t=322s
+    epoch 10: loss 0.1921 val_ap 0.9616 val_f1 0.9605 t=357s
+    epoch 11: loss 0.1903 val_ap 0.9612 val_f1 0.9605 t=393s
+    epoch 12: loss 0.1895 val_ap 0.9624 val_f1 0.9604 t=429s
+    epoch 13: loss 0.1881 val_ap 0.9640 val_f1 0.9606 t=464s
+    epoch 14: loss 0.1853 val_ap 0.9654 val_f1 0.9604 t=500s
+  MV-IDGL-style (4 views) seed=1000: F1=0.9685 AUC=0.9938 AP=0.9881 time=500s
+[12:36:20] TMAGSL-ID seed 1017
+    epoch 1: loss 0.6306 val_ap 0.9325 val_f1 0.9505 t=28s
+    epoch 2: loss 0.2634 val_ap 0.9433 val_f1 0.9573 t=57s
+    epoch 3: loss 0.2267 val_ap 0.9541 val_f1 0.9592 t=86s
+    epoch 4: loss 0.2161 val_ap 0.9561 val_f1 0.9596 t=114s
+    epoch 5: loss 0.2120 val_ap 0.9548 val_f1 0.9596 t=141s
+    epoch 6: loss 0.2079 val_ap 0.9555 val_f1 0.9590 t=169s
+    epoch 7: loss 0.2056 val_ap 0.9543 val_f1 0.9581 t=197s
+  TMAGSL-ID seed=1017: F1=0.9656 AUC=0.9856 AP=0.9688 time=197s
+[12:40:30] Fixed-uniform fusion seed 1017
+    epoch 1: loss 0.6099 val_ap 0.9296 val_f1 0.9563 t=28s
+    epoch 2: loss 0.2529 val_ap 0.9525 val_f1 0.9607 t=55s
+    epoch 3: loss 0.2247 val_ap 0.9588 val_f1 0.9613 t=82s
+    epoch 4: loss 0.2145 val_ap 0.9596 val_f1 0.9610 t=109s
+    epoch 5: loss 0.2086 val_ap 0.9609 val_f1 0.9600 t=143s
+    epoch 6: loss 0.2046 val_ap 0.9644 val_f1 0.9588 t=171s
+    epoch 7: loss 0.2027 val_ap 0.9666 val_f1 0.9593 t=198s
+    epoch 8: loss 0.1994 val_ap 0.9651 val_f1 0.9590 t=227s
+    epoch 9: loss 0.1983 val_ap 0.9700 val_f1 0.9588 t=254s
+    epoch 10: loss 0.1958 val_ap 0.9705 val_f1 0.9582 t=280s
+    epoch 11: loss 0.1931 val_ap 0.9702 val_f1 0.9572 t=306s
+    epoch 12: loss 0.1929 val_ap 0.9724 val_f1 0.9576 t=332s
+    epoch 13: loss 0.1925 val_ap 0.9735 val_f1 0.9576 t=359s
+    epoch 14: loss 0.1892 val_ap 0.9737 val_f1 0.9576 t=386s
+  Fixed-uniform fusion seed=1017: F1=0.9557 AUC=0.9782 AP=0.9535 time=386s
+[12:47:50] TMAGSL-ID (hard rewiring) seed 1017
+    epoch 1: loss 0.6487 val_ap 0.9276 val_f1 0.9497 t=29s
+    epoch 2: loss 0.2642 val_ap 0.9468 val_f1 0.9575 t=56s
+    epoch 3: loss 0.2254 val_ap 0.9572 val_f1 0.9600 t=83s
+    epoch 4: loss 0.2163 val_ap 0.9562 val_f1 0.9606 t=110s
+    epoch 5: loss 0.2115 val_ap 0.9553 val_f1 0.9606 t=139s
+    epoch 6: loss 0.2078 val_ap 0.9578 val_f1 0.9608 t=167s
+    epoch 7: loss 0.2054 val_ap 0.9576 val_f1 0.9601 t=194s
+    epoch 8: loss 0.2019 val_ap 0.9562 val_f1 0.9592 t=221s
+    epoch 9: loss 0.2000 val_ap 0.9559 val_f1 0.9589 t=250s
+  TMAGSL-ID (hard rewiring) seed=1017: F1=0.9686 AUC=0.9871 AP=0.9700 time=250s
+[12:52:58] Multi-view, fixed graph (no GSL) seed 1017
+    epoch 1: loss 0.6513 val_ap 0.9210 val_f1 0.9487 t=22s
+    epoch 2: loss 0.2654 val_ap 0.9430 val_f1 0.9587 t=44s
+    epoch 3: loss 0.2236 val_ap 0.9467 val_f1 0.9589 t=67s
+    epoch 4: loss 0.2128 val_ap 0.9501 val_f1 0.9597 t=88s
+    epoch 5: loss 0.2072 val_ap 0.9451 val_f1 0.9591 t=109s
+    epoch 6: loss 0.2035 val_ap 0.9473 val_f1 0.9594 t=130s
+    epoch 7: loss 0.2011 val_ap 0.9529 val_f1 0.9603 t=152s
+    epoch 8: loss 0.1983 val_ap 0.9534 val_f1 0.9605 t=173s
+    epoch 9: loss 0.1975 val_ap 0.9561 val_f1 0.9603 t=195s
+    epoch 10: loss 0.1953 val_ap 0.9577 val_f1 0.9606 t=217s
+    epoch 11: loss 0.1927 val_ap 0.9630 val_f1 0.9604 t=238s
+    epoch 12: loss 0.1918 val_ap 0.9623 val_f1 0.9603 t=260s
+    epoch 13: loss 0.1917 val_ap 0.9633 val_f1 0.9603 t=281s
+    epoch 14: loss 0.1890 val_ap 0.9644 val_f1 0.9601 t=303s
+  Multi-view, fixed graph (no GSL) seed=1017: F1=0.9451 AUC=0.9901 AP=0.9774 time=303s
+[12:58:45] E-GraphSAGE seed 1017
+    epoch 1: loss 0.5972 val_ap 0.9165 val_f1 0.9582 t=12s
+    epoch 2: loss 0.2412 val_ap 0.9385 val_f1 0.9593 t=24s
+    epoch 3: loss 0.2120 val_ap 0.9510 val_f1 0.9605 t=36s
+    epoch 4: loss 0.2052 val_ap 0.9552 val_f1 0.9606 t=48s
+    epoch 5: loss 0.2011 val_ap 0.9569 val_f1 0.9605 t=60s
+    epoch 6: loss 0.1973 val_ap 0.9558 val_f1 0.9608 t=71s
+    epoch 7: loss 0.1958 val_ap 0.9524 val_f1 0.9613 t=83s
+    epoch 8: loss 0.1928 val_ap 0.9526 val_f1 0.9616 t=95s
+  E-GraphSAGE seed=1017: F1=0.9688 AUC=0.9924 AP=0.9866 time=95s
+[13:00:58] GAT seed 1017
+    epoch 1: loss 0.7386 val_ap 0.9112 val_f1 0.9441 t=14s
+    epoch 2: loss 0.2569 val_ap 0.9311 val_f1 0.9566 t=28s
+    epoch 3: loss 0.2247 val_ap 0.9425 val_f1 0.9587 t=41s
+    epoch 4: loss 0.2149 val_ap 0.9510 val_f1 0.9602 t=55s
+    epoch 5: loss 0.2090 val_ap 0.9559 val_f1 0.9601 t=70s
+    epoch 6: loss 0.2057 val_ap 0.9598 val_f1 0.9602 t=84s
+    epoch 7: loss 0.2033 val_ap 0.9612 val_f1 0.9600 t=99s
+    epoch 8: loss 0.2002 val_ap 0.9604 val_f1 0.9599 t=112s
+    epoch 9: loss 0.1990 val_ap 0.9626 val_f1 0.9607 t=126s
+    epoch 10: loss 0.1969 val_ap 0.9645 val_f1 0.9610 t=139s
+    epoch 11: loss 0.1946 val_ap 0.9672 val_f1 0.9599 t=153s
+    epoch 12: loss 0.1938 val_ap 0.9695 val_f1 0.9610 t=167s
+    epoch 13: loss 0.1933 val_ap 0.9705 val_f1 0.9606 t=181s
+    epoch 14: loss 0.1908 val_ap 0.9714 val_f1 0.9600 t=195s
+  GAT seed=1017: F1=0.9762 AUC=0.9889 AP=0.9705 time=195s
+[13:04:46] MV-IDGL-style (4 views) seed 1017
+    epoch 1: loss 0.6002 val_ap 0.9190 val_f1 0.9477 t=47s
+    epoch 2: loss 0.2590 val_ap 0.9403 val_f1 0.9587 t=85s
+    epoch 3: loss 0.2243 val_ap 0.9490 val_f1 0.9582 t=122s
+    epoch 4: loss 0.2140 val_ap 0.9490 val_f1 0.9588 t=159s
+    epoch 5: loss 0.2085 val_ap 0.9500 val_f1 0.9599 t=197s
+    epoch 6: loss 0.2046 val_ap 0.9523 val_f1 0.9601 t=235s
+    epoch 7: loss 0.2025 val_ap 0.9555 val_f1 0.9608 t=276s
+    epoch 8: loss 0.1992 val_ap 0.9571 val_f1 0.9617 t=312s
+    epoch 9: loss 0.1977 val_ap 0.9592 val_f1 0.9616 t=349s
+    epoch 10: loss 0.1952 val_ap 0.9653 val_f1 0.9623 t=386s
+    epoch 11: loss 0.1927 val_ap 0.9678 val_f1 0.9624 t=423s
+    epoch 12: loss 0.1918 val_ap 0.9672 val_f1 0.9623 t=461s
+    epoch 13: loss 0.1911 val_ap 0.9689 val_f1 0.9617 t=498s
+    epoch 14: loss 0.1882 val_ap 0.9670 val_f1 0.9620 t=536s
+  MV-IDGL-style (4 views) seed=1017: F1=0.9774 AUC=0.9949 AP=0.9884 time=536s
+[13:14:49] TMAGSL-ID seed 1034
+    epoch 1: loss 0.6190 val_ap 0.9209 val_f1 0.9568 t=32s
+    epoch 2: loss 0.2579 val_ap 0.9478 val_f1 0.9611 t=66s
+    epoch 3: loss 0.2232 val_ap 0.9474 val_f1 0.9616 t=96s
+    epoch 4: loss 0.2142 val_ap 0.9539 val_f1 0.9610 t=126s
+    epoch 5: loss 0.2102 val_ap 0.9555 val_f1 0.9598 t=162s
+    epoch 6: loss 0.2050 val_ap 0.9560 val_f1 0.9595 t=195s
+    epoch 7: loss 0.2041 val_ap 0.9554 val_f1 0.9590 t=228s
+    epoch 8: loss 0.2009 val_ap 0.9576 val_f1 0.9594 t=258s
+    epoch 9: loss 0.1988 val_ap 0.9559 val_f1 0.9591 t=288s
+    epoch 10: loss 0.1969 val_ap 0.9549 val_f1 0.9591 t=320s
+    epoch 11: loss 0.1960 val_ap 0.9529 val_f1 0.9584 t=352s
+  TMAGSL-ID seed=1034: F1=0.9699 AUC=0.9863 AP=0.9760 time=352s
+[13:21:41] Fixed-uniform fusion seed 1034
+    epoch 1: loss 0.7400 val_ap 0.9164 val_f1 0.9315 t=30s
+    epoch 2: loss 0.2877 val_ap 0.9508 val_f1 0.9515 t=61s
+    epoch 3: loss 0.2290 val_ap 0.9458 val_f1 0.9593 t=94s
+    epoch 4: loss 0.2168 val_ap 0.9465 val_f1 0.9592 t=125s
+    epoch 5: loss 0.2117 val_ap 0.9513 val_f1 0.9593 t=156s
+    epoch 6: loss 0.2067 val_ap 0.9579 val_f1 0.9592 t=187s
+    epoch 7: loss 0.2043 val_ap 0.9590 val_f1 0.9590 t=218s
+    epoch 8: loss 0.2013 val_ap 0.9627 val_f1 0.9586 t=252s
+    epoch 9: loss 0.1978 val_ap 0.9644 val_f1 0.9589 t=284s
+    epoch 10: loss 0.1944 val_ap 0.9661 val_f1 0.9586 t=317s
+    epoch 11: loss 0.1939 val_ap 0.9668 val_f1 0.9582 t=348s
+    epoch 12: loss 0.1909 val_ap 0.9665 val_f1 0.9583 t=380s
+    epoch 13: loss 0.1896 val_ap 0.9674 val_f1 0.9584 t=411s
+    epoch 14: loss 0.1878 val_ap 0.9690 val_f1 0.9582 t=444s
+  Fixed-uniform fusion seed=1034: F1=0.9298 AUC=0.9662 AP=0.9671 time=444s
+[13:30:08] TMAGSL-ID (hard rewiring) seed 1034
+    epoch 1: loss 0.6459 val_ap 0.9039 val_f1 0.9384 t=41s
+    epoch 2: loss 0.2706 val_ap 0.9280 val_f1 0.9582 t=74s
+    epoch 3: loss 0.2268 val_ap 0.9576 val_f1 0.9620 t=108s
+    epoch 4: loss 0.2151 val_ap 0.9490 val_f1 0.9607 t=142s
+    epoch 5: loss 0.2102 val_ap 0.9592 val_f1 0.9613 t=175s
+    epoch 6: loss 0.2063 val_ap 0.9582 val_f1 0.9603 t=210s
+    epoch 7: loss 0.2042 val_ap 0.9561 val_f1 0.9604 t=243s
+    epoch 8: loss 0.2009 val_ap 0.9492 val_f1 0.9580 t=275s
+  TMAGSL-ID (hard rewiring) seed=1034: F1=0.9747 AUC=0.9886 AP=0.9797 time=275s
+[13:35:43] Multi-view, fixed graph (no GSL) seed 1034
+    epoch 1: loss 0.6374 val_ap 0.9188 val_f1 0.9488 t=26s
+    epoch 2: loss 0.2609 val_ap 0.9525 val_f1 0.9568 t=51s
+    epoch 3: loss 0.2227 val_ap 0.9551 val_f1 0.9584 t=76s
+    epoch 4: loss 0.2122 val_ap 0.9623 val_f1 0.9585 t=100s
+    epoch 5: loss 0.2084 val_ap 0.9638 val_f1 0.9589 t=123s
+    epoch 6: loss 0.2033 val_ap 0.9686 val_f1 0.9594 t=150s
+    epoch 7: loss 0.2022 val_ap 0.9682 val_f1 0.9594 t=174s
+    epoch 8: loss 0.1991 val_ap 0.9699 val_f1 0.9601 t=198s
+    epoch 9: loss 0.1967 val_ap 0.9703 val_f1 0.9604 t=221s
+    epoch 10: loss 0.1935 val_ap 0.9710 val_f1 0.9602 t=247s
+    epoch 11: loss 0.1922 val_ap 0.9713 val_f1 0.9601 t=270s
+    epoch 12: loss 0.1905 val_ap 0.9677 val_f1 0.9603 t=294s
+    epoch 13: loss 0.1894 val_ap 0.9663 val_f1 0.9606 t=317s
+    epoch 14: loss 0.1875 val_ap 0.9696 val_f1 0.9604 t=342s
+  Multi-view, fixed graph (no GSL) seed=1034: F1=0.9773 AUC=0.9943 AP=0.9894 time=342s
+[13:42:11] E-GraphSAGE seed 1034
+    epoch 1: loss 1.1295 val_ap 0.9199 val_f1 0.9447 t=14s
+    epoch 2: loss 0.2527 val_ap 0.9530 val_f1 0.9599 t=26s
+    epoch 3: loss 0.2168 val_ap 0.9560 val_f1 0.9607 t=38s
+    epoch 4: loss 0.2080 val_ap 0.9624 val_f1 0.9616 t=51s
+    epoch 5: loss 0.2044 val_ap 0.9605 val_f1 0.9613 t=64s
+    epoch 6: loss 0.1997 val_ap 0.9639 val_f1 0.9612 t=77s
+    epoch 7: loss 0.1983 val_ap 0.9613 val_f1 0.9617 t=90s
+    epoch 8: loss 0.1952 val_ap 0.9589 val_f1 0.9616 t=102s
+    epoch 9: loss 0.1925 val_ap 0.9576 val_f1 0.9615 t=117s
+  E-GraphSAGE seed=1034: F1=0.9830 AUC=0.9894 AP=0.9833 time=117s
+[13:44:44] GAT seed 1034
+    epoch 1: loss 0.6768 val_ap 0.9022 val_f1 0.9426 t=15s
+    epoch 2: loss 0.2601 val_ap 0.9029 val_f1 0.9491 t=29s
+    epoch 3: loss 0.2289 val_ap 0.9115 val_f1 0.9551 t=44s
+    epoch 4: loss 0.2185 val_ap 0.9201 val_f1 0.9591 t=58s
+    epoch 5: loss 0.2132 val_ap 0.9237 val_f1 0.9593 t=72s
+    epoch 6: loss 0.2088 val_ap 0.9270 val_f1 0.9595 t=86s
+    epoch 7: loss 0.2075 val_ap 0.9356 val_f1 0.9593 t=100s
+    epoch 8: loss 0.2051 val_ap 0.9328 val_f1 0.9594 t=114s
+    epoch 9: loss 0.2024 val_ap 0.9356 val_f1 0.9589 t=128s
+    epoch 10: loss 0.1995 val_ap 0.9404 val_f1 0.9599 t=142s
+    epoch 11: loss 0.1995 val_ap 0.9321 val_f1 0.9575 t=156s
+    epoch 12: loss 0.1973 val_ap 0.9383 val_f1 0.9586 t=170s
+    epoch 13: loss 0.1961 val_ap 0.9396 val_f1 0.9592 t=184s
+  GAT seed=1034: F1=0.9657 AUC=0.9874 AP=0.9709 time=184s
+[13:48:26] MV-IDGL-style (4 views) seed 1034
+    epoch 1: loss 0.6391 val_ap 0.9133 val_f1 0.9464 t=38s
+    epoch 2: loss 0.2587 val_ap 0.9446 val_f1 0.9598 t=75s
+    epoch 3: loss 0.2227 val_ap 0.9475 val_f1 0.9593 t=112s
+    epoch 4: loss 0.2128 val_ap 0.9534 val_f1 0.9594 t=149s
+    epoch 5: loss 0.2086 val_ap 0.9501 val_f1 0.9600 t=186s
+    epoch 6: loss 0.2040 val_ap 0.9568 val_f1 0.9602 t=223s
+    epoch 7: loss 0.2026 val_ap 0.9556 val_f1 0.9603 t=260s
+    epoch 8: loss 0.1998 val_ap 0.9613 val_f1 0.9609 t=298s
+    epoch 9: loss 0.1979 val_ap 0.9655 val_f1 0.9619 t=335s
+    epoch 10: loss 0.1944 val_ap 0.9687 val_f1 0.9620 t=373s
+    epoch 11: loss 0.1940 val_ap 0.9699 val_f1 0.9622 t=411s
+    epoch 12: loss 0.1923 val_ap 0.9714 val_f1 0.9623 t=448s
+    epoch 13: loss 0.1912 val_ap 0.9715 val_f1 0.9624 t=485s
+    epoch 14: loss 0.1898 val_ap 0.9730 val_f1 0.9622 t=522s
+  MV-IDGL-style (4 views) seed=1034: F1=0.9803 AUC=0.9958 AP=0.9902 time=522s
+[13:58:14] TMAGSL-ID seed 1051
+    epoch 1: loss 0.6414 val_ap 0.9170 val_f1 0.9567 t=31s
+    epoch 2: loss 0.2601 val_ap 0.9490 val_f1 0.9607 t=61s
+    epoch 3: loss 0.2244 val_ap 0.9533 val_f1 0.9614 t=91s
+    epoch 4: loss 0.2151 val_ap 0.9533 val_f1 0.9608 t=122s
+    epoch 5: loss 0.2105 val_ap 0.9538 val_f1 0.9610 t=151s
+    epoch 6: loss 0.2066 val_ap 0.9504 val_f1 0.9611 t=182s
+  TMAGSL-ID seed=1051: F1=0.9692 AUC=0.9917 AP=0.9840 time=182s
+[14:02:13] Fixed-uniform fusion seed 1051
+    epoch 1: loss 0.6381 val_ap 0.9084 val_f1 0.9241 t=30s
+    epoch 2: loss 0.2590 val_ap 0.9277 val_f1 0.9460 t=61s
+    epoch 3: loss 0.2266 val_ap 0.9441 val_f1 0.9559 t=91s
+    epoch 4: loss 0.2171 val_ap 0.9424 val_f1 0.9581 t=120s
+    epoch 5: loss 0.2117 val_ap 0.9459 val_f1 0.9588 t=152s
+    epoch 6: loss 0.2076 val_ap 0.9453 val_f1 0.9588 t=182s
+    epoch 7: loss 0.2060 val_ap 0.9474 val_f1 0.9590 t=211s
+    epoch 8: loss 0.2030 val_ap 0.9545 val_f1 0.9581 t=240s
+    epoch 9: loss 0.2004 val_ap 0.9567 val_f1 0.9584 t=270s
+    epoch 10: loss 0.1992 val_ap 0.9621 val_f1 0.9594 t=299s
+    epoch 11: loss 0.1974 val_ap 0.9633 val_f1 0.9591 t=330s
+    epoch 12: loss 0.1957 val_ap 0.9666 val_f1 0.9594 t=363s
+    epoch 13: loss 0.1934 val_ap 0.9664 val_f1 0.9590 t=393s
+    epoch 14: loss 0.1910 val_ap 0.9649 val_f1 0.9588 t=430s
+  Fixed-uniform fusion seed=1051: F1=0.9542 AUC=0.9818 AP=0.9693 time=430s
+[14:10:46] TMAGSL-ID (hard rewiring) seed 1051
+    epoch 1: loss 0.6470 val_ap 0.9230 val_f1 0.9561 t=39s
+    epoch 2: loss 0.2658 val_ap 0.9528 val_f1 0.9614 t=77s
+    epoch 3: loss 0.2287 val_ap 0.9531 val_f1 0.9611 t=115s
+    epoch 4: loss 0.2162 val_ap 0.9573 val_f1 0.9614 t=153s
+    epoch 5: loss 0.2108 val_ap 0.9565 val_f1 0.9608 t=191s
+    epoch 6: loss 0.2067 val_ap 0.9573 val_f1 0.9604 t=229s
+    epoch 7: loss 0.2046 val_ap 0.9586 val_f1 0.9599 t=267s
+  TMAGSL-ID (hard rewiring) seed=1051: F1=0.9739 AUC=0.9928 AP=0.9846 time=267s
+[14:16:33] Multi-view, fixed graph (no GSL) seed 1051
+    epoch 1: loss 0.5879 val_ap 0.9172 val_f1 0.9512 t=30s
+    epoch 2: loss 0.2554 val_ap 0.9360 val_f1 0.9591 t=61s
+    epoch 3: loss 0.2239 val_ap 0.9365 val_f1 0.9593 t=91s
+    epoch 4: loss 0.2153 val_ap 0.9413 val_f1 0.9595 t=120s
+    epoch 5: loss 0.2089 val_ap 0.9468 val_f1 0.9591 t=149s
+    epoch 6: loss 0.2042 val_ap 0.9445 val_f1 0.9594 t=178s
+    epoch 7: loss 0.2024 val_ap 0.9496 val_f1 0.9593 t=207s
+    epoch 8: loss 0.1989 val_ap 0.9571 val_f1 0.9594 t=237s
+    epoch 9: loss 0.1966 val_ap 0.9565 val_f1 0.9597 t=266s
+    epoch 10: loss 0.1945 val_ap 0.9576 val_f1 0.9593 t=296s
+    epoch 11: loss 0.1939 val_ap 0.9645 val_f1 0.9594 t=325s
+    epoch 12: loss 0.1924 val_ap 0.9644 val_f1 0.9602 t=354s
+    epoch 13: loss 0.1911 val_ap 0.9634 val_f1 0.9600 t=383s
+    epoch 14: loss 0.1882 val_ap 0.9639 val_f1 0.9600 t=413s
+  Multi-view, fixed graph (no GSL) seed=1051: F1=0.9762 AUC=0.9951 AP=0.9908 time=413s
+[14:24:35] E-GraphSAGE seed 1051
+    epoch 1: loss 0.6096 val_ap 0.9171 val_f1 0.9554 t=20s
+    epoch 2: loss 0.2414 val_ap 0.9084 val_f1 0.9603 t=39s
+    epoch 3: loss 0.2143 val_ap 0.9288 val_f1 0.9608 t=58s
+    epoch 4: loss 0.2056 val_ap 0.9398 val_f1 0.9617 t=77s
+    epoch 5: loss 0.2005 val_ap 0.9371 val_f1 0.9618 t=95s
+    epoch 6: loss 0.1973 val_ap 0.9422 val_f1 0.9615 t=114s
+    epoch 7: loss 0.1961 val_ap 0.9472 val_f1 0.9616 t=133s
+    epoch 8: loss 0.1931 val_ap 0.9509 val_f1 0.9619 t=152s
+    epoch 9: loss 0.1909 val_ap 0.9519 val_f1 0.9619 t=171s
+    epoch 10: loss 0.1895 val_ap 0.9535 val_f1 0.9616 t=189s
+    epoch 11: loss 0.1876 val_ap 0.9505 val_f1 0.9614 t=208s
+    epoch 12: loss 0.1859 val_ap 0.9538 val_f1 0.9615 t=227s
+    epoch 13: loss 0.1841 val_ap 0.9533 val_f1 0.9613 t=245s
+    epoch 14: loss 0.1815 val_ap 0.9482 val_f1 0.9612 t=264s
+  E-GraphSAGE seed=1051: F1=0.9846 AUC=0.9927 AP=0.9849 time=264s
+[14:29:58] GAT seed 1051
+    epoch 1: loss 0.6072 val_ap 0.9102 val_f1 0.9225 t=21s
+    epoch 2: loss 0.2519 val_ap 0.9326 val_f1 0.9595 t=43s
+    epoch 3: loss 0.2228 val_ap 0.9412 val_f1 0.9598 t=64s
+    epoch 4: loss 0.2134 val_ap 0.9508 val_f1 0.9594 t=86s
+    epoch 5: loss 0.2080 val_ap 0.9535 val_f1 0.9596 t=108s
+    epoch 6: loss 0.2032 val_ap 0.9511 val_f1 0.9602 t=129s
+    epoch 7: loss 0.2016 val_ap 0.9498 val_f1 0.9599 t=150s
+    epoch 8: loss 0.1988 val_ap 0.9498 val_f1 0.9593 t=171s
+  GAT seed=1051: F1=0.9712 AUC=0.9897 AP=0.9782 time=171s
+[14:33:47] MV-IDGL-style (4 views) seed 1051
+    epoch 1: loss 0.6496 val_ap 0.9184 val_f1 0.9496 t=44s
+    epoch 2: loss 0.2705 val_ap 0.9526 val_f1 0.9579 t=88s
+    epoch 3: loss 0.2289 val_ap 0.9584 val_f1 0.9588 t=131s
+    epoch 4: loss 0.2158 val_ap 0.9588 val_f1 0.9584 t=174s
+    epoch 5: loss 0.2087 val_ap 0.9616 val_f1 0.9589 t=217s
+    epoch 6: loss 0.2049 val_ap 0.9531 val_f1 0.9601 t=261s
+    epoch 7: loss 0.2029 val_ap 0.9483 val_f1 0.9607 t=304s
+    epoch 8: loss 0.2002 val_ap 0.9585 val_f1 0.9610 t=347s
+  MV-IDGL-style (4 views) seed=1051: F1=0.9698 AUC=0.9930 AP=0.9866 time=347s
+[14:41:01] TMAGSL-ID seed 1068
+    epoch 1: loss 0.5857 val_ap 0.9053 val_f1 0.8980 t=37s
+    epoch 2: loss 0.2857 val_ap 0.9540 val_f1 0.9595 t=75s
+    epoch 3: loss 0.2244 val_ap 0.9467 val_f1 0.9590 t=113s
+    epoch 4: loss 0.2117 val_ap 0.9634 val_f1 0.9593 t=150s
+    epoch 5: loss 0.2053 val_ap 0.9671 val_f1 0.9597 t=187s
+    epoch 6: loss 0.2009 val_ap 0.9676 val_f1 0.9605 t=225s
+    epoch 7: loss 0.1985 val_ap 0.9705 val_f1 0.9597 t=262s
+    epoch 8: loss 0.1967 val_ap 0.9670 val_f1 0.9604 t=299s
+    epoch 9: loss 0.1952 val_ap 0.9716 val_f1 0.9605 t=336s
+    epoch 10: loss 0.1938 val_ap 0.9738 val_f1 0.9603 t=373s
+    epoch 11: loss 0.1915 val_ap 0.9745 val_f1 0.9604 t=410s
+    epoch 12: loss 0.1899 val_ap 0.9742 val_f1 0.9601 t=447s
+    epoch 13: loss 0.1879 val_ap 0.9749 val_f1 0.9605 t=484s
+    epoch 14: loss 0.1864 val_ap 0.9754 val_f1 0.9603 t=520s
+  TMAGSL-ID seed=1068: F1=0.9558 AUC=0.9861 AP=0.9743 time=521s
+[14:51:00] Fixed-uniform fusion seed 1068
+    epoch 1: loss 0.6013 val_ap 0.9270 val_f1 0.9563 t=36s
+    epoch 2: loss 0.2610 val_ap 0.9256 val_f1 0.9583 t=73s
+    epoch 3: loss 0.2264 val_ap 0.9371 val_f1 0.9598 t=109s
+    epoch 4: loss 0.2179 val_ap 0.9440 val_f1 0.9592 t=145s
+    epoch 5: loss 0.2120 val_ap 0.9461 val_f1 0.9583 t=181s
+    epoch 6: loss 0.2076 val_ap 0.9545 val_f1 0.9588 t=210s
+    epoch 7: loss 0.2043 val_ap 0.9636 val_f1 0.9590 t=233s
+    epoch 8: loss 0.2016 val_ap 0.9601 val_f1 0.9584 t=256s
+    epoch 9: loss 0.2013 val_ap 0.9639 val_f1 0.9594 t=279s
+    epoch 10: loss 0.1996 val_ap 0.9647 val_f1 0.9595 t=302s
+    epoch 11: loss 0.1969 val_ap 0.9641 val_f1 0.9591 t=325s
+    epoch 12: loss 0.1964 val_ap 0.9665 val_f1 0.9592 t=349s
+    epoch 13: loss 0.1935 val_ap 0.9660 val_f1 0.9591 t=372s
+    epoch 14: loss 0.1932 val_ap 0.9680 val_f1 0.9588 t=396s
+  Fixed-uniform fusion seed=1068: F1=0.9484 AUC=0.9882 AP=0.9815 time=396s
+[14:58:29] TMAGSL-ID (hard rewiring) seed 1068
+    epoch 1: loss 0.6320 val_ap 0.9118 val_f1 0.9328 t=26s
+    epoch 2: loss 0.2958 val_ap 0.9535 val_f1 0.9597 t=52s
+    epoch 3: loss 0.2294 val_ap 0.9511 val_f1 0.9605 t=79s
+    epoch 4: loss 0.2168 val_ap 0.9534 val_f1 0.9598 t=105s
+    epoch 5: loss 0.2109 val_ap 0.9586 val_f1 0.9598 t=132s
+    epoch 6: loss 0.2052 val_ap 0.9576 val_f1 0.9601 t=158s
+    epoch 7: loss 0.2022 val_ap 0.9604 val_f1 0.9604 t=184s
+    epoch 8: loss 0.2000 val_ap 0.9535 val_f1 0.9592 t=210s
+    epoch 9: loss 0.1983 val_ap 0.9653 val_f1 0.9596 t=237s
+    epoch 10: loss 0.1961 val_ap 0.9663 val_f1 0.9588 t=264s
+    epoch 11: loss 0.1940 val_ap 0.9662 val_f1 0.9591 t=292s
+    epoch 12: loss 0.1924 val_ap 0.9675 val_f1 0.9597 t=319s
+    epoch 13: loss 0.1885 val_ap 0.9668 val_f1 0.9594 t=346s
+    epoch 14: loss 0.1867 val_ap 0.9659 val_f1 0.9589 t=374s
+  TMAGSL-ID (hard rewiring) seed=1068: F1=0.9726 AUC=0.9920 AP=0.9851 time=374s
+[15:05:43] Multi-view, fixed graph (no GSL) seed 1068
+    epoch 1: loss 0.5562 val_ap 0.9115 val_f1 0.9254 t=23s
+    epoch 2: loss 0.2963 val_ap 0.9367 val_f1 0.9585 t=45s
+    epoch 3: loss 0.2289 val_ap 0.9385 val_f1 0.9613 t=67s
+    epoch 4: loss 0.2165 val_ap 0.9480 val_f1 0.9604 t=89s
+    epoch 5: loss 0.2083 val_ap 0.9534 val_f1 0.9601 t=111s
+    epoch 6: loss 0.2020 val_ap 0.9611 val_f1 0.9605 t=133s
+    epoch 7: loss 0.1990 val_ap 0.9639 val_f1 0.9607 t=157s
+    epoch 8: loss 0.1964 val_ap 0.9479 val_f1 0.9604 t=178s
+    epoch 9: loss 0.1951 val_ap 0.9535 val_f1 0.9610 t=201s
+    epoch 10: loss 0.1935 val_ap 0.9604 val_f1 0.9609 t=222s
+  Multi-view, fixed graph (no GSL) seed=1068: F1=0.9674 AUC=0.9920 AP=0.9838 time=222s
+[15:10:15] E-GraphSAGE seed 1068
+    epoch 1: loss 0.6118 val_ap 0.9260 val_f1 0.9553 t=13s
+    epoch 2: loss 0.2439 val_ap 0.9312 val_f1 0.9606 t=25s
+    epoch 3: loss 0.2165 val_ap 0.9422 val_f1 0.9598 t=38s
+    epoch 4: loss 0.2075 val_ap 0.9434 val_f1 0.9611 t=50s
+    epoch 5: loss 0.2026 val_ap 0.9517 val_f1 0.9613 t=63s
+    epoch 6: loss 0.1983 val_ap 0.9619 val_f1 0.9617 t=76s
+    epoch 7: loss 0.1958 val_ap 0.9658 val_f1 0.9617 t=89s
+    epoch 8: loss 0.1939 val_ap 0.9652 val_f1 0.9615 t=102s
+    epoch 9: loss 0.1926 val_ap 0.9672 val_f1 0.9620 t=114s
+    epoch 10: loss 0.1905 val_ap 0.9671 val_f1 0.9626 t=128s
+    epoch 11: loss 0.1891 val_ap 0.9669 val_f1 0.9623 t=140s
+    epoch 12: loss 0.1878 val_ap 0.9650 val_f1 0.9616 t=153s
+    epoch 13: loss 0.1845 val_ap 0.9652 val_f1 0.9616 t=166s
+  E-GraphSAGE seed=1068: F1=0.9808 AUC=0.9913 AP=0.9877 time=166s
+[15:13:40] GAT seed 1068
+    epoch 1: loss 0.9496 val_ap 0.8981 val_f1 0.9263 t=15s
+    epoch 2: loss 0.2557 val_ap 0.9214 val_f1 0.9576 t=30s
+    epoch 3: loss 0.2254 val_ap 0.9279 val_f1 0.9583 t=44s
+    epoch 4: loss 0.2165 val_ap 0.9311 val_f1 0.9590 t=59s
+    epoch 5: loss 0.2104 val_ap 0.9358 val_f1 0.9591 t=73s
+    epoch 6: loss 0.2058 val_ap 0.9405 val_f1 0.9593 t=87s
+    epoch 7: loss 0.2035 val_ap 0.9408 val_f1 0.9600 t=102s
+    epoch 8: loss 0.2012 val_ap 0.9411 val_f1 0.9585 t=116s
+    epoch 9: loss 0.1996 val_ap 0.9424 val_f1 0.9595 t=130s
+    epoch 10: loss 0.1989 val_ap 0.9458 val_f1 0.9583 t=145s
+    epoch 11: loss 0.1967 val_ap 0.9444 val_f1 0.9576 t=160s
+    epoch 12: loss 0.1961 val_ap 0.9440 val_f1 0.9589 t=174s
+    epoch 13: loss 0.1933 val_ap 0.9427 val_f1 0.9585 t=188s
+  GAT seed=1068: F1=0.9696 AUC=0.9751 AP=0.9458 time=188s
+[15:17:27] MV-IDGL-style (4 views) seed 1068
+    epoch 1: loss 0.6905 val_ap 0.9244 val_f1 0.9523 t=44s
+    epoch 2: loss 0.2668 val_ap 0.9550 val_f1 0.9595 t=83s
+    epoch 3: loss 0.2277 val_ap 0.9567 val_f1 0.9600 t=119s
+    epoch 4: loss 0.2171 val_ap 0.9576 val_f1 0.9607 t=154s
+    epoch 5: loss 0.2106 val_ap 0.9599 val_f1 0.9609 t=190s
+    epoch 6: loss 0.2054 val_ap 0.9599 val_f1 0.9610 t=227s
+    epoch 7: loss 0.2029 val_ap 0.9639 val_f1 0.9615 t=262s
+    epoch 8: loss 0.2001 val_ap 0.9611 val_f1 0.9610 t=298s
+    epoch 9: loss 0.1982 val_ap 0.9659 val_f1 0.9616 t=335s
+    epoch 10: loss 0.1962 val_ap 0.9672 val_f1 0.9618 t=371s
+    epoch 11: loss 0.1948 val_ap 0.9668 val_f1 0.9616 t=407s
+    epoch 12: loss 0.1934 val_ap 0.9669 val_f1 0.9620 t=443s
+    epoch 13: loss 0.1904 val_ap 0.9674 val_f1 0.9616 t=478s
+  MV-IDGL-style (4 views) seed=1068: F1=0.9856 AUC=0.9956 AP=0.9887 time=478s
+[15:26:33] TMAGSL-ID seed 1085
+    epoch 1: loss 0.7679 val_ap 0.9254 val_f1 0.9539 t=29s
+    epoch 2: loss 0.2601 val_ap 0.9490 val_f1 0.9614 t=57s
+    epoch 3: loss 0.2240 val_ap 0.9477 val_f1 0.9615 t=85s
+    epoch 4: loss 0.2147 val_ap 0.9531 val_f1 0.9614 t=112s
+    epoch 5: loss 0.2103 val_ap 0.9606 val_f1 0.9607 t=140s
+    epoch 6: loss 0.2062 val_ap 0.9598 val_f1 0.9601 t=168s
+    epoch 7: loss 0.2040 val_ap 0.9612 val_f1 0.9598 t=197s
+    epoch 8: loss 0.2011 val_ap 0.9598 val_f1 0.9593 t=225s
+  TMAGSL-ID seed=1085: F1=0.9731 AUC=0.9897 AP=0.9827 time=225s
+[15:31:16] Fixed-uniform fusion seed 1085
+    epoch 1: loss 0.6233 val_ap 0.9167 val_f1 0.9476 t=28s
+    epoch 2: loss 0.2587 val_ap 0.9539 val_f1 0.9609 t=60s
+    epoch 3: loss 0.2219 val_ap 0.9401 val_f1 0.9590 t=91s
+    epoch 4: loss 0.2107 val_ap 0.9562 val_f1 0.9607 t=120s
+    epoch 5: loss 0.2063 val_ap 0.9580 val_f1 0.9604 t=149s
+    epoch 6: loss 0.2026 val_ap 0.9581 val_f1 0.9610 t=177s
+    epoch 7: loss 0.2000 val_ap 0.9569 val_f1 0.9598 t=205s
+    epoch 8: loss 0.1981 val_ap 0.9576 val_f1 0.9602 t=233s
+    epoch 9: loss 0.1954 val_ap 0.9584 val_f1 0.9609 t=261s
+    epoch 10: loss 0.1944 val_ap 0.9596 val_f1 0.9609 t=289s
+    epoch 11: loss 0.1922 val_ap 0.9602 val_f1 0.9594 t=317s
+    epoch 12: loss 0.1908 val_ap 0.9604 val_f1 0.9594 t=346s
+    epoch 13: loss 0.1897 val_ap 0.9619 val_f1 0.9585 t=374s
+  Fixed-uniform fusion seed=1085: F1=0.6535 AUC=0.9886 AP=0.9789 time=374s
+[15:38:31] TMAGSL-ID (hard rewiring) seed 1085
+    epoch 1: loss 0.7332 val_ap 0.9224 val_f1 0.9444 t=29s
+    epoch 2: loss 0.2601 val_ap 0.9292 val_f1 0.9540 t=58s
+    epoch 3: loss 0.2232 val_ap 0.9377 val_f1 0.9562 t=87s
+    epoch 4: loss 0.2132 val_ap 0.9459 val_f1 0.9581 t=115s
+    epoch 5: loss 0.2087 val_ap 0.9436 val_f1 0.9581 t=144s
+    epoch 6: loss 0.2052 val_ap 0.9466 val_f1 0.9583 t=172s
+    epoch 7: loss 0.2019 val_ap 0.9482 val_f1 0.9587 t=200s
+    epoch 8: loss 0.1995 val_ap 0.9490 val_f1 0.9591 t=229s
+    epoch 9: loss 0.1961 val_ap 0.9448 val_f1 0.9588 t=257s
+    epoch 10: loss 0.1949 val_ap 0.9465 val_f1 0.9589 t=286s
+    epoch 11: loss 0.1919 val_ap 0.9488 val_f1 0.9577 t=315s
+  TMAGSL-ID (hard rewiring) seed=1085: F1=0.9825 AUC=0.9874 AP=0.9804 time=315s
+[15:44:45] Multi-view, fixed graph (no GSL) seed 1085
+    epoch 1: loss 0.6402 val_ap 0.9256 val_f1 0.9501 t=23s
+    epoch 2: loss 0.2526 val_ap 0.9423 val_f1 0.9598 t=45s
+    epoch 3: loss 0.2185 val_ap 0.9488 val_f1 0.9595 t=67s
+    epoch 4: loss 0.2096 val_ap 0.9529 val_f1 0.9592 t=89s
+    epoch 5: loss 0.2059 val_ap 0.9614 val_f1 0.9589 t=111s
+    epoch 6: loss 0.2029 val_ap 0.9622 val_f1 0.9588 t=133s
+    epoch 7: loss 0.2003 val_ap 0.9654 val_f1 0.9587 t=156s
+    epoch 8: loss 0.1993 val_ap 0.9653 val_f1 0.9589 t=178s
+    epoch 9: loss 0.1961 val_ap 0.9629 val_f1 0.9591 t=200s
+    epoch 10: loss 0.1950 val_ap 0.9629 val_f1 0.9595 t=222s
+    epoch 11: loss 0.1926 val_ap 0.9623 val_f1 0.9591 t=244s
+  Multi-view, fixed graph (no GSL) seed=1085: F1=0.9794 AUC=0.9901 AP=0.9837 time=244s
+[15:49:39] E-GraphSAGE seed 1085
+    epoch 1: loss 0.6285 val_ap 0.9289 val_f1 0.9522 t=14s
+    epoch 2: loss 0.2394 val_ap 0.9507 val_f1 0.9600 t=29s
+    epoch 3: loss 0.2144 val_ap 0.9592 val_f1 0.9599 t=43s
+    epoch 4: loss 0.2061 val_ap 0.9609 val_f1 0.9606 t=55s
+    epoch 5: loss 0.2025 val_ap 0.9621 val_f1 0.9601 t=68s
+    epoch 6: loss 0.1992 val_ap 0.9657 val_f1 0.9609 t=82s
+    epoch 7: loss 0.1963 val_ap 0.9646 val_f1 0.9599 t=94s
+    epoch 8: loss 0.1949 val_ap 0.9659 val_f1 0.9599 t=107s
+    epoch 9: loss 0.1917 val_ap 0.9655 val_f1 0.9596 t=120s
+  E-GraphSAGE seed=1085: F1=0.9744 AUC=0.9923 AP=0.9881 time=120s
+[15:52:18] GAT seed 1085
+    epoch 1: loss 0.6810 val_ap 0.9063 val_f1 0.9571 t=14s
+    epoch 2: loss 0.2433 val_ap 0.9234 val_f1 0.9408 t=29s
+    epoch 3: loss 0.2176 val_ap 0.9454 val_f1 0.9437 t=44s
+    epoch 4: loss 0.2090 val_ap 0.9551 val_f1 0.9447 t=60s
+    epoch 5: loss 0.2062 val_ap 0.9622 val_f1 0.9550 t=74s
+    epoch 6: loss 0.2026 val_ap 0.9632 val_f1 0.9502 t=89s
+    epoch 7: loss 0.2003 val_ap 0.9625 val_f1 0.9596 t=103s
+    epoch 8: loss 0.1981 val_ap 0.9655 val_f1 0.9601 t=118s
+    epoch 9: loss 0.1952 val_ap 0.9676 val_f1 0.9584 t=133s
+    epoch 10: loss 0.1941 val_ap 0.9704 val_f1 0.9591 t=147s
+    epoch 11: loss 0.1923 val_ap 0.9723 val_f1 0.9582 t=162s
+    epoch 12: loss 0.1900 val_ap 0.9673 val_f1 0.9584 t=176s
+    epoch 13: loss 0.1888 val_ap 0.9711 val_f1 0.9595 t=192s
+    epoch 14: loss 0.1874 val_ap 0.9680 val_f1 0.9591 t=206s
+  GAT seed=1085: F1=0.9755 AUC=0.9887 AP=0.9639 time=206s
+[15:56:23] MV-IDGL-style (4 views) seed 1085
+    epoch 1: loss 0.6360 val_ap 0.9174 val_f1 0.9505 t=37s
+    epoch 2: loss 0.2584 val_ap 0.9457 val_f1 0.9594 t=72s
+    epoch 3: loss 0.2229 val_ap 0.9430 val_f1 0.9591 t=108s
+    epoch 4: loss 0.2127 val_ap 0.9389 val_f1 0.9583 t=146s
+    epoch 5: loss 0.2079 val_ap 0.9436 val_f1 0.9582 t=182s
+  MV-IDGL-style (4 views) seed=1085: F1=0.9717 AUC=0.9875 AP=0.9797 time=182s
+[16:00:33] TMAGSL-ID seed 1102
+    epoch 1: loss 0.5343 val_ap 0.9050 val_f1 0.9194 t=28s
+    epoch 2: loss 0.2579 val_ap 0.9303 val_f1 0.9552 t=57s
+    epoch 3: loss 0.2284 val_ap 0.9344 val_f1 0.9579 t=85s
+    epoch 4: loss 0.2173 val_ap 0.9413 val_f1 0.9588 t=114s
+    epoch 5: loss 0.2129 val_ap 0.9471 val_f1 0.9588 t=147s
+    epoch 6: loss 0.2090 val_ap 0.9524 val_f1 0.9587 t=175s
+    epoch 7: loss 0.2064 val_ap 0.9550 val_f1 0.9588 t=203s
+    epoch 8: loss 0.2036 val_ap 0.9596 val_f1 0.9590 t=231s
+    epoch 9: loss 0.2011 val_ap 0.9609 val_f1 0.9588 t=271s
+    epoch 10: loss 0.1992 val_ap 0.9610 val_f1 0.9590 t=298s
+    epoch 11: loss 0.1978 val_ap 0.9627 val_f1 0.9590 t=324s
+    epoch 12: loss 0.1950 val_ap 0.9638 val_f1 0.9598 t=349s
+    epoch 13: loss 0.1939 val_ap 0.9660 val_f1 0.9592 t=376s
+    epoch 14: loss 0.1923 val_ap 0.9667 val_f1 0.9596 t=402s
+  TMAGSL-ID seed=1102: F1=0.9785 AUC=0.9898 AP=0.9831 time=402s
+[16:08:08] Fixed-uniform fusion seed 1102
+    epoch 1: loss 0.5508 val_ap 0.9131 val_f1 0.9045 t=27s
+    epoch 2: loss 0.2568 val_ap 0.9235 val_f1 0.9588 t=53s
+    epoch 3: loss 0.2260 val_ap 0.9294 val_f1 0.9592 t=79s
+    epoch 4: loss 0.2158 val_ap 0.9338 val_f1 0.9598 t=105s
+    epoch 5: loss 0.2118 val_ap 0.9349 val_f1 0.9595 t=130s
+    epoch 6: loss 0.2082 val_ap 0.9447 val_f1 0.9611 t=156s
+    epoch 7: loss 0.2051 val_ap 0.9472 val_f1 0.9607 t=181s
+    epoch 8: loss 0.2019 val_ap 0.9504 val_f1 0.9606 t=209s
+    epoch 9: loss 0.1995 val_ap 0.9495 val_f1 0.9607 t=237s
+    epoch 10: loss 0.1978 val_ap 0.9501 val_f1 0.9607 t=262s
+    epoch 11: loss 0.1959 val_ap 0.9550 val_f1 0.9606 t=288s
+    epoch 12: loss 0.1954 val_ap 0.9560 val_f1 0.9603 t=314s
+    epoch 13: loss 0.1918 val_ap 0.9544 val_f1 0.9603 t=339s
+    epoch 14: loss 0.1904 val_ap 0.9581 val_f1 0.9597 t=365s
+  Fixed-uniform fusion seed=1102: F1=0.6452 AUC=0.9184 AP=0.9381 time=365s
+[16:15:05] TMAGSL-ID (hard rewiring) seed 1102
+    epoch 1: loss 0.5548 val_ap 0.8909 val_f1 0.8917 t=27s
+    epoch 2: loss 0.2603 val_ap 0.9337 val_f1 0.9578 t=54s
+    epoch 3: loss 0.2254 val_ap 0.9400 val_f1 0.9586 t=80s
+    epoch 4: loss 0.2164 val_ap 0.9403 val_f1 0.9586 t=106s
+    epoch 5: loss 0.2121 val_ap 0.9417 val_f1 0.9587 t=133s
+    epoch 6: loss 0.2089 val_ap 0.9466 val_f1 0.9584 t=161s
+    epoch 7: loss 0.2056 val_ap 0.9462 val_f1 0.9582 t=189s
+    epoch 8: loss 0.2030 val_ap 0.9558 val_f1 0.9577 t=215s
+    epoch 9: loss 0.2005 val_ap 0.9516 val_f1 0.9581 t=242s
+    epoch 10: loss 0.1988 val_ap 0.9582 val_f1 0.9587 t=268s
+    epoch 11: loss 0.1979 val_ap 0.9588 val_f1 0.9585 t=294s
+    epoch 12: loss 0.1946 val_ap 0.9617 val_f1 0.9589 t=321s
+    epoch 13: loss 0.1930 val_ap 0.9641 val_f1 0.9589 t=348s
+    epoch 14: loss 0.1919 val_ap 0.9656 val_f1 0.9589 t=374s
+  TMAGSL-ID (hard rewiring) seed=1102: F1=0.9646 AUC=0.9911 AP=0.9832 time=374s
+[16:22:12] Multi-view, fixed graph (no GSL) seed 1102
+    epoch 1: loss 0.6408 val_ap 0.9287 val_f1 0.9582 t=21s
+    epoch 2: loss 0.2579 val_ap 0.9415 val_f1 0.9581 t=41s
+    epoch 3: loss 0.2225 val_ap 0.9422 val_f1 0.9579 t=63s
+    epoch 4: loss 0.2128 val_ap 0.9436 val_f1 0.9584 t=83s
+    epoch 5: loss 0.2081 val_ap 0.9507 val_f1 0.9579 t=105s
+    epoch 6: loss 0.2043 val_ap 0.9589 val_f1 0.9597 t=126s
+    epoch 7: loss 0.2021 val_ap 0.9598 val_f1 0.9601 t=146s
+    epoch 8: loss 0.1999 val_ap 0.9654 val_f1 0.9603 t=167s
+    epoch 9: loss 0.1976 val_ap 0.9643 val_f1 0.9601 t=187s
+    epoch 10: loss 0.1955 val_ap 0.9661 val_f1 0.9583 t=208s
+    epoch 11: loss 0.1939 val_ap 0.9682 val_f1 0.9592 t=229s
+    epoch 12: loss 0.1912 val_ap 0.9703 val_f1 0.9593 t=249s
+    epoch 13: loss 0.1898 val_ap 0.9721 val_f1 0.9567 t=269s
+    epoch 14: loss 0.1873 val_ap 0.9711 val_f1 0.9568 t=290s
+  Multi-view, fixed graph (no GSL) seed=1102: F1=0.9512 AUC=0.9906 AP=0.9850 time=290s
+[16:27:45] E-GraphSAGE seed 1102
+    epoch 1: loss 0.6382 val_ap 0.9205 val_f1 0.9576 t=12s
+    epoch 2: loss 0.2453 val_ap 0.9379 val_f1 0.9614 t=22s
+    epoch 3: loss 0.2151 val_ap 0.9461 val_f1 0.9611 t=34s
+    epoch 4: loss 0.2063 val_ap 0.9550 val_f1 0.9611 t=45s
+    epoch 5: loss 0.2022 val_ap 0.9589 val_f1 0.9610 t=56s
+    epoch 6: loss 0.1988 val_ap 0.9662 val_f1 0.9610 t=67s
+    epoch 7: loss 0.1968 val_ap 0.9615 val_f1 0.9609 t=78s
+    epoch 8: loss 0.1940 val_ap 0.9622 val_f1 0.9609 t=89s
+    epoch 9: loss 0.1917 val_ap 0.9634 val_f1 0.9610 t=100s
+  E-GraphSAGE seed=1102: F1=0.9803 AUC=0.9960 AP=0.9923 time=100s
+[16:29:58] GAT seed 1102
+    epoch 1: loss 0.7279 val_ap 0.9166 val_f1 0.9495 t=12s
+    epoch 2: loss 0.2525 val_ap 0.9275 val_f1 0.9376 t=25s
+    epoch 3: loss 0.2215 val_ap 0.9334 val_f1 0.9429 t=37s
+    epoch 4: loss 0.2128 val_ap 0.9348 val_f1 0.9432 t=49s
+    epoch 5: loss 0.2080 val_ap 0.9385 val_f1 0.9555 t=61s
+    epoch 6: loss 0.2038 val_ap 0.9409 val_f1 0.9557 t=73s
+    epoch 7: loss 0.2014 val_ap 0.9406 val_f1 0.9576 t=85s
+    epoch 8: loss 0.1997 val_ap 0.9456 val_f1 0.9577 t=97s
+    epoch 9: loss 0.1973 val_ap 0.9429 val_f1 0.9577 t=110s
+    epoch 10: loss 0.1958 val_ap 0.9432 val_f1 0.9572 t=123s
+    epoch 11: loss 0.1943 val_ap 0.9553 val_f1 0.9577 t=135s
+    epoch 12: loss 0.1918 val_ap 0.9518 val_f1 0.9576 t=147s
+    epoch 13: loss 0.1907 val_ap 0.9518 val_f1 0.9596 t=159s
+    epoch 14: loss 0.1890 val_ap 0.9492 val_f1 0.9591 t=172s
+  GAT seed=1102: F1=0.9661 AUC=0.9896 AP=0.9817 time=172s
+[16:33:25] MV-IDGL-style (4 views) seed 1102
+    epoch 1: loss 0.9396 val_ap 0.9075 val_f1 0.9494 t=36s
+    epoch 2: loss 0.2736 val_ap 0.9368 val_f1 0.9597 t=71s
+    epoch 3: loss 0.2270 val_ap 0.9367 val_f1 0.9613 t=105s
+    epoch 4: loss 0.2162 val_ap 0.9390 val_f1 0.9613 t=139s
+    epoch 5: loss 0.2111 val_ap 0.9433 val_f1 0.9614 t=173s
+    epoch 6: loss 0.2068 val_ap 0.9485 val_f1 0.9615 t=207s
+    epoch 7: loss 0.2037 val_ap 0.9509 val_f1 0.9612 t=242s
+    epoch 8: loss 0.2009 val_ap 0.9577 val_f1 0.9615 t=276s
+    epoch 9: loss 0.1984 val_ap 0.9596 val_f1 0.9615 t=310s
+    epoch 10: loss 0.1964 val_ap 0.9634 val_f1 0.9612 t=344s
+    epoch 11: loss 0.1949 val_ap 0.9665 val_f1 0.9613 t=379s
+    epoch 12: loss 0.1924 val_ap 0.9683 val_f1 0.9614 t=413s
+    epoch 13: loss 0.1912 val_ap 0.9701 val_f1 0.9612 t=447s
+    epoch 14: loss 0.1889 val_ap 0.9712 val_f1 0.9610 t=481s
+  MV-IDGL-style (4 views) seed=1102: F1=0.9841 AUC=0.9952 AP=0.9891 time=481s
+[16:42:26] TMAGSL-ID seed 1119
+    epoch 1: loss 0.7400 val_ap 0.9288 val_f1 0.9525 t=26s
+    epoch 2: loss 0.2735 val_ap 0.9560 val_f1 0.9580 t=52s
+    epoch 3: loss 0.2312 val_ap 0.9593 val_f1 0.9584 t=78s
+    epoch 4: loss 0.2189 val_ap 0.9537 val_f1 0.9591 t=104s
+    epoch 5: loss 0.2140 val_ap 0.9507 val_f1 0.9590 t=130s
+    epoch 6: loss 0.2093 val_ap 0.9481 val_f1 0.9589 t=155s
+  TMAGSL-ID seed=1119: F1=0.9687 AUC=0.9861 AP=0.9745 time=155s
+[16:45:59] Fixed-uniform fusion seed 1119
+    epoch 1: loss 0.5334 val_ap 0.9159 val_f1 0.9500 t=27s
+    epoch 2: loss 0.3050 val_ap 0.9582 val_f1 0.9588 t=53s
+    epoch 3: loss 0.2246 val_ap 0.9610 val_f1 0.9594 t=78s
+    epoch 4: loss 0.2136 val_ap 0.9620 val_f1 0.9601 t=104s
+    epoch 5: loss 0.2086 val_ap 0.9640 val_f1 0.9597 t=130s
+    epoch 6: loss 0.2047 val_ap 0.9670 val_f1 0.9590 t=156s
+    epoch 7: loss 0.2012 val_ap 0.9675 val_f1 0.9591 t=182s
+    epoch 8: loss 0.1988 val_ap 0.9686 val_f1 0.9595 t=207s
+    epoch 9: loss 0.1964 val_ap 0.9689 val_f1 0.9598 t=233s
+    epoch 10: loss 0.1930 val_ap 0.9674 val_f1 0.9598 t=258s
+    epoch 11: loss 0.1929 val_ap 0.9677 val_f1 0.9600 t=284s
+    epoch 12: loss 0.1902 val_ap 0.9677 val_f1 0.9600 t=64834s
+  Fixed-uniform fusion seed=1119: F1=0.9732 AUC=0.9919 AP=0.9826 time=64834s
+[10:47:40] TMAGSL-ID (hard rewiring) seed 1119
+    epoch 1: loss 0.7595 val_ap 0.9258 val_f1 0.9501 t=33s
+    epoch 2: loss 0.2761 val_ap 0.9469 val_f1 0.9578 t=71s
+    epoch 3: loss 0.2291 val_ap 0.9610 val_f1 0.9576 t=107s
+    epoch 4: loss 0.2164 val_ap 0.9591 val_f1 0.9576 t=145s
+    epoch 5: loss 0.2114 val_ap 0.9555 val_f1 0.9577 t=183s
+    epoch 6: loss 0.2061 val_ap 0.9582 val_f1 0.9577 t=221s
+  TMAGSL-ID (hard rewiring) seed=1119: F1=0.9694 AUC=0.9852 AP=0.9713 time=221s
+[10:52:40] Multi-view, fixed graph (no GSL) seed 1119
+    epoch 1: loss 0.5908 val_ap 0.9201 val_f1 0.9485 t=31s
+    epoch 2: loss 0.2591 val_ap 0.9322 val_f1 0.9580 t=61s
+    epoch 3: loss 0.2268 val_ap 0.9387 val_f1 0.9604 t=90s
+    epoch 4: loss 0.2156 val_ap 0.9409 val_f1 0.9608 t=119s
+    epoch 5: loss 0.2094 val_ap 0.9392 val_f1 0.9604 t=148s
+    epoch 6: loss 0.2040 val_ap 0.9383 val_f1 0.9604 t=177s
+    epoch 7: loss 0.2016 val_ap 0.9378 val_f1 0.9608 t=206s
+  Multi-view, fixed graph (no GSL) seed=1119: F1=0.9703 AUC=0.9892 AP=0.9813 time=206s
+[10:57:17] E-GraphSAGE seed 1119
+    epoch 1: loss 0.5677 val_ap 0.9206 val_f1 0.9570 t=20s
+    epoch 2: loss 0.2490 val_ap 0.9313 val_f1 0.9602 t=39s
+    epoch 3: loss 0.2170 val_ap 0.9369 val_f1 0.9599 t=58s
+    epoch 4: loss 0.2057 val_ap 0.9426 val_f1 0.9607 t=82s
+    epoch 5: loss 0.2021 val_ap 0.9481 val_f1 0.9608 t=102s
+    epoch 6: loss 0.1974 val_ap 0.9456 val_f1 0.9614 t=120s
+    epoch 7: loss 0.1952 val_ap 0.9445 val_f1 0.9613 t=138s
+    epoch 8: loss 0.1931 val_ap 0.9463 val_f1 0.9617 t=155s
+  E-GraphSAGE seed=1119: F1=0.9844 AUC=0.9918 AP=0.9819 time=155s
+[11:00:49] GAT seed 1119
+    epoch 1: loss 0.6295 val_ap 0.9272 val_f1 0.9537 t=22s
+    epoch 2: loss 0.2438 val_ap 0.9290 val_f1 0.9550 t=44s
+    epoch 3: loss 0.2212 val_ap 0.9386 val_f1 0.9582 t=66s
+    epoch 4: loss 0.2128 val_ap 0.9376 val_f1 0.9590 t=88s
+    epoch 5: loss 0.2083 val_ap 0.9459 val_f1 0.9591 t=109s
+    epoch 6: loss 0.2039 val_ap 0.9436 val_f1 0.9597 t=132s
+    epoch 7: loss 0.2016 val_ap 0.9428 val_f1 0.9596 t=153s
+    epoch 8: loss 0.2009 val_ap 0.9485 val_f1 0.9597 t=175s
+    epoch 9: loss 0.1979 val_ap 0.9516 val_f1 0.9603 t=196s
+    epoch 10: loss 0.1951 val_ap 0.9469 val_f1 0.9601 t=217s
+    epoch 11: loss 0.1957 val_ap 0.9454 val_f1 0.9598 t=238s
+    epoch 12: loss 0.1930 val_ap 0.9519 val_f1 0.9602 t=260s
+    epoch 13: loss 0.1913 val_ap 0.9473 val_f1 0.9607 t=281s
+    epoch 14: loss 0.1904 val_ap 0.9496 val_f1 0.9608 t=1576s
+  GAT seed=1119: F1=0.6629 AUC=0.9804 AP=0.9544 time=1576s
+[11:28:05] MV-IDGL-style (4 views) seed 1119
+    epoch 1: loss 0.7317 val_ap 0.9159 val_f1 0.9473 t=43s
+    epoch 2: loss 0.2717 val_ap 0.9245 val_f1 0.9587 t=85s
+    epoch 3: loss 0.2302 val_ap 0.9270 val_f1 0.9591 t=127s
+    epoch 4: loss 0.2170 val_ap 0.9311 val_f1 0.9605 t=169s
+    epoch 5: loss 0.2112 val_ap 0.9318 val_f1 0.9603 t=210s
+    epoch 6: loss 0.2059 val_ap 0.9337 val_f1 0.9607 t=252s
+    epoch 7: loss 0.2028 val_ap 0.9373 val_f1 0.9611 t=399s
+    epoch 8: loss 0.2011 val_ap 0.9382 val_f1 0.9604 t=441s
+    epoch 9: loss 0.1987 val_ap 0.9440 val_f1 0.9605 t=483s
+    epoch 10: loss 0.1952 val_ap 0.9550 val_f1 0.9615 t=525s
+    epoch 11: loss 0.1954 val_ap 0.9618 val_f1 0.9615 t=566s
+    epoch 12: loss 0.1929 val_ap 0.9635 val_f1 0.9616 t=784s
+    epoch 13: loss 0.1910 val_ap 0.9648 val_f1 0.9621 t=827s
+    epoch 14: loss 0.1893 val_ap 0.9694 val_f1 0.9621 t=869s
+  MV-IDGL-style (4 views) seed=1119: F1=0.9842 AUC=0.9935 AP=0.9744 time=869s
+[11:44:02] TMAGSL-ID seed 1136
+    epoch 1: loss 1.1273 val_ap 0.9124 val_f1 0.9502 t=41s
+    epoch 2: loss 0.2741 val_ap 0.9551 val_f1 0.9592 t=78s
+    epoch 3: loss 0.2295 val_ap 0.9600 val_f1 0.9582 t=115s
+    epoch 4: loss 0.2172 val_ap 0.9630 val_f1 0.9589 t=152s
+    epoch 5: loss 0.2136 val_ap 0.9628 val_f1 0.9587 t=195s
+    epoch 6: loss 0.2078 val_ap 0.9639 val_f1 0.9588 t=233s
+    epoch 7: loss 0.2054 val_ap 0.9639 val_f1 0.9582 t=270s
+    epoch 8: loss 0.2012 val_ap 0.9598 val_f1 0.9580 t=308s
+    epoch 9: loss 0.1984 val_ap 0.9609 val_f1 0.9572 t=353s
+  TMAGSL-ID seed=1136: F1=0.9723 AUC=0.9934 AP=0.9865 time=353s
+[11:51:19] Fixed-uniform fusion seed 1136
+    epoch 1: loss 0.7547 val_ap 0.9154 val_f1 0.9486 t=10496s
+    epoch 2: loss 0.2770 val_ap 0.9414 val_f1 0.9581 t=10522s
+    epoch 3: loss 0.2318 val_ap 0.9437 val_f1 0.9579 t=10545s
+    epoch 4: loss 0.2184 val_ap 0.9474 val_f1 0.9587 t=10568s
+    epoch 5: loss 0.2138 val_ap 0.9565 val_f1 0.9585 t=10602s
+    epoch 6: loss 0.2079 val_ap 0.9590 val_f1 0.9575 t=10640s
+    epoch 7: loss 0.2053 val_ap 0.9601 val_f1 0.9570 t=10677s
+    epoch 8: loss 0.2016 val_ap 0.9595 val_f1 0.9571 t=10713s
+    epoch 9: loss 0.1992 val_ap 0.9623 val_f1 0.9573 t=10749s
+    epoch 10: loss 0.1972 val_ap 0.9636 val_f1 0.9573 t=10785s
+    epoch 11: loss 0.1949 val_ap 0.9621 val_f1 0.9573 t=10822s
+    epoch 12: loss 0.1944 val_ap 0.9610 val_f1 0.9572 t=10858s
+    epoch 13: loss 0.1911 val_ap 0.9650 val_f1 0.9572 t=10899s
+    epoch 14: loss 0.1916 val_ap 0.9657 val_f1 0.9573 t=10938s
+  Fixed-uniform fusion seed=1136: F1=0.6600 AUC=0.9894 AP=0.9805 time=10939s
+[14:54:58] TMAGSL-ID (hard rewiring) seed 1136
+    epoch 1: loss 1.1268 val_ap 0.9121 val_f1 0.9504 t=43s
+    epoch 2: loss 0.2745 val_ap 0.9534 val_f1 0.9597 t=84s
+    epoch 3: loss 0.2295 val_ap 0.9607 val_f1 0.9586 t=118s
+    epoch 4: loss 0.2170 val_ap 0.9628 val_f1 0.9583 t=143s
+    epoch 5: loss 0.2135 val_ap 0.9622 val_f1 0.9601 t=173s
+    epoch 6: loss 0.2066 val_ap 0.9623 val_f1 0.9600 t=201s
+    epoch 7: loss 0.2050 val_ap 0.9624 val_f1 0.9605 t=226s
+    epoch 8: loss 0.2015 val_ap 0.9610 val_f1 0.9609 t=253s
+    epoch 9: loss 0.1996 val_ap 0.9623 val_f1 0.9600 t=283s
+    epoch 10: loss 0.1971 val_ap 0.9608 val_f1 0.9599 t=312s
+  TMAGSL-ID (hard rewiring) seed=1136: F1=0.9834 AUC=0.9944 AP=0.9906 time=312s
+[15:01:16] Multi-view, fixed graph (no GSL) seed 1136
+    epoch 1: loss 0.6365 val_ap 0.9168 val_f1 0.9472 t=22s
+    epoch 2: loss 0.2674 val_ap 0.9579 val_f1 0.9588 t=146s
+    epoch 3: loss 0.2230 val_ap 0.9493 val_f1 0.9588 t=174s
+    epoch 4: loss 0.2114 val_ap 0.9615 val_f1 0.9591 t=212s
+    epoch 5: loss 0.2082 val_ap 0.9622 val_f1 0.9593 t=246s
+    epoch 6: loss 0.2019 val_ap 0.9572 val_f1 0.9595 t=277s
+    epoch 7: loss 0.2003 val_ap 0.9505 val_f1 0.9600 t=310s
+    epoch 8: loss 0.1973 val_ap 0.9517 val_f1 0.9599 t=341s
+  Multi-view, fixed graph (no GSL) seed=1136: F1=0.9746 AUC=0.9918 AP=0.9840 time=341s
+[15:34:58] E-GraphSAGE seed 1136
+    epoch 1: loss 0.5675 val_ap 0.9138 val_f1 0.9583 t=10s
+    epoch 2: loss 0.2435 val_ap 0.9372 val_f1 0.9608 t=21s
+    epoch 3: loss 0.2139 val_ap 0.9450 val_f1 0.9602 t=31s
+    epoch 4: loss 0.2052 val_ap 0.9498 val_f1 0.9606 t=41s
+    epoch 5: loss 0.2020 val_ap 0.9566 val_f1 0.9611 t=51s
+    epoch 6: loss 0.1968 val_ap 0.9555 val_f1 0.9617 t=62s
+    epoch 7: loss 0.1954 val_ap 0.9534 val_f1 0.9617 t=72s
+    epoch 8: loss 0.1926 val_ap 0.9532 val_f1 0.9617 t=83s
+  E-GraphSAGE seed=1136: F1=0.9782 AUC=0.9922 AP=0.9872 time=83s
+[15:36:49] GAT seed 1136
+    epoch 1: loss 0.5823 val_ap 0.9193 val_f1 0.9496 t=12s
+    epoch 2: loss 0.2514 val_ap 0.9300 val_f1 0.9555 t=23s
+    epoch 3: loss 0.2209 val_ap 0.9359 val_f1 0.9564 t=35s
+    epoch 4: loss 0.2117 val_ap 0.9388 val_f1 0.9575 t=46s
+    epoch 5: loss 0.2094 val_ap 0.9397 val_f1 0.9585 t=57s
+    epoch 6: loss 0.2040 val_ap 0.9421 val_f1 0.9588 t=69s
+    epoch 7: loss 0.2026 val_ap 0.9463 val_f1 0.9593 t=80s
+    epoch 8: loss 0.1997 val_ap 0.9440 val_f1 0.9591 t=95s
+    epoch 9: loss 0.1985 val_ap 0.9512 val_f1 0.9593 t=109s
+    epoch 10: loss 0.1963 val_ap 0.9544 val_f1 0.9596 t=125s
+    epoch 11: loss 0.1945 val_ap 0.9494 val_f1 0.9592 t=142s
+    epoch 12: loss 0.1941 val_ap 0.9550 val_f1 0.9607 t=156s
+    epoch 13: loss 0.1914 val_ap 0.9591 val_f1 0.9605 t=169s
+    epoch 14: loss 0.1920 val_ap 0.9623 val_f1 0.9601 t=182s
+  GAT seed=1136: F1=0.9708 AUC=0.9870 AP=0.9772 time=182s
+[15:40:31] MV-IDGL-style (4 views) seed 1136
+    epoch 1: loss 0.6731 val_ap 0.9227 val_f1 0.9519 t=37s
+    epoch 2: loss 0.2695 val_ap 0.9409 val_f1 0.9600 t=77s
+    epoch 3: loss 0.2265 val_ap 0.9432 val_f1 0.9603 t=117s
+    epoch 4: loss 0.2151 val_ap 0.9422 val_f1 0.9607 t=166s
+    epoch 5: loss 0.2108 val_ap 0.9434 val_f1 0.9607 t=232s
+    epoch 6: loss 0.2042 val_ap 0.9473 val_f1 0.9604 t=271s
+    epoch 7: loss 0.2020 val_ap 0.9491 val_f1 0.9611 t=311s
+    epoch 8: loss 0.1990 val_ap 0.9532 val_f1 0.9615 t=354s
+    epoch 9: loss 0.1964 val_ap 0.9594 val_f1 0.9616 t=411s
+    epoch 10: loss 0.1946 val_ap 0.9602 val_f1 0.9617 t=462s
+    epoch 11: loss 0.1929 val_ap 0.9575 val_f1 0.9616 t=502s
+    epoch 12: loss 0.1925 val_ap 0.9605 val_f1 0.9616 t=562s
+    epoch 13: loss 0.1900 val_ap 0.9600 val_f1 0.9617 t=627s
+    epoch 14: loss 0.1896 val_ap 0.9652 val_f1 0.9618 t=684s
+  MV-IDGL-style (4 views) seed=1136: F1=0.9816 AUC=0.9938 AP=0.9865 time=684s
+[15:53:29] TMAGSL-ID seed 1153
+    epoch 1: loss 0.6091 val_ap 0.8917 val_f1 0.9413 t=28s
+    epoch 2: loss 0.2627 val_ap 0.9285 val_f1 0.9586 t=55s
+    epoch 3: loss 0.2225 val_ap 0.9460 val_f1 0.9602 t=101s
+    epoch 4: loss 0.2126 val_ap 0.9506 val_f1 0.9606 t=152s
+    epoch 5: loss 0.2075 val_ap 0.9518 val_f1 0.9606 t=187s
+    epoch 6: loss 0.2035 val_ap 0.9462 val_f1 0.9611 t=235s
+    epoch 7: loss 0.2015 val_ap 0.9469 val_f1 0.9603 t=309s
+    epoch 8: loss 0.1993 val_ap 0.9434 val_f1 0.9603 t=361s
+  TMAGSL-ID seed=1153: F1=0.9707 AUC=0.9896 AP=0.9815 time=361s
+[16:01:32] Fixed-uniform fusion seed 1153
+    epoch 1: loss 0.7666 val_ap 0.9153 val_f1 0.9490 t=57s
+    epoch 2: loss 0.2824 val_ap 0.9487 val_f1 0.9593 t=86s
+    epoch 3: loss 0.2349 val_ap 0.9507 val_f1 0.9597 t=129s
+    epoch 4: loss 0.2224 val_ap 0.9501 val_f1 0.9599 t=164s
+    epoch 5: loss 0.2166 val_ap 0.9463 val_f1 0.9598 t=199s
+    epoch 6: loss 0.2123 val_ap 0.9506 val_f1 0.9602 t=227s
+    epoch 7: loss 0.2098 val_ap 0.9529 val_f1 0.9600 t=265s
+    epoch 8: loss 0.2066 val_ap 0.9585 val_f1 0.9602 t=303s
+    epoch 9: loss 0.2041 val_ap 0.9573 val_f1 0.9604 t=335s
+    epoch 10: loss 0.2021 val_ap 0.9593 val_f1 0.9603 t=382s
+    epoch 11: loss 0.1999 val_ap 0.9439 val_f1 0.9599 t=429s
+    epoch 12: loss 0.1985 val_ap 0.9462 val_f1 0.9595 t=467s
+    epoch 13: loss 0.1960 val_ap 0.9592 val_f1 0.9588 t=506s
+  Fixed-uniform fusion seed=1153: F1=0.9763 AUC=0.9947 AP=0.9892 time=506s
+[16:11:49] TMAGSL-ID (hard rewiring) seed 1153
+    epoch 1: loss 0.6361 val_ap 0.8901 val_f1 0.9468 t=50s
+    epoch 2: loss 0.2997 val_ap 0.9236 val_f1 0.9590 t=83s
+    epoch 3: loss 0.2329 val_ap 0.9475 val_f1 0.9590 t=116s
+    epoch 4: loss 0.2179 val_ap 0.9486 val_f1 0.9595 t=148s
+    epoch 5: loss 0.2117 val_ap 0.9484 val_f1 0.9598 t=180s
+    epoch 6: loss 0.2075 val_ap 0.9478 val_f1 0.9592 t=212s
+    epoch 7: loss 0.2046 val_ap 0.9544 val_f1 0.9594 t=247s
+    epoch 8: loss 0.2016 val_ap 0.9510 val_f1 0.9595 t=279s
+    epoch 9: loss 0.1988 val_ap 0.9532 val_f1 0.9592 t=316s
+    epoch 10: loss 0.1967 val_ap 0.9596 val_f1 0.9601 t=353s
+    epoch 11: loss 0.1945 val_ap 0.9511 val_f1 0.9600 t=389s
+    epoch 12: loss 0.1929 val_ap 0.9635 val_f1 0.9602 t=422s
+    epoch 13: loss 0.1916 val_ap 0.9602 val_f1 0.9601 t=456s
+    epoch 14: loss 0.1905 val_ap 0.9655 val_f1 0.9601 t=489s
+  TMAGSL-ID (hard rewiring) seed=1153: F1=0.9664 AUC=0.9898 AP=0.9804 time=490s
+[16:21:09] Multi-view, fixed graph (no GSL) seed 1153
+    epoch 1: loss 0.6355 val_ap 0.9288 val_f1 0.9488 t=26s
+    epoch 2: loss 0.2583 val_ap 0.9516 val_f1 0.9592 t=52s
+    epoch 3: loss 0.2231 val_ap 0.9520 val_f1 0.9598 t=78s
+    epoch 4: loss 0.2137 val_ap 0.9559 val_f1 0.9598 t=105s
+    epoch 5: loss 0.2076 val_ap 0.9561 val_f1 0.9598 t=132s
+    epoch 6: loss 0.2036 val_ap 0.9566 val_f1 0.9596 t=157s
+    epoch 7: loss 0.2008 val_ap 0.9558 val_f1 0.9599 t=182s
+    epoch 8: loss 0.1990 val_ap 0.9549 val_f1 0.9596 t=207s
+    epoch 9: loss 0.1967 val_ap 0.9565 val_f1 0.9599 t=237s
+    epoch 10: loss 0.1953 val_ap 0.9599 val_f1 0.9601 t=262s
+    epoch 11: loss 0.1941 val_ap 0.9579 val_f1 0.9601 t=300s
+    epoch 12: loss 0.1924 val_ap 0.9586 val_f1 0.9607 t=342s
+    epoch 13: loss 0.1914 val_ap 0.9544 val_f1 0.9607 t=383s
+  Multi-view, fixed graph (no GSL) seed=1153: F1=0.9742 AUC=0.9961 AP=0.9923 time=383s
+[16:28:49] E-GraphSAGE seed 1153
+    epoch 1: loss 0.5944 val_ap 0.9306 val_f1 0.9592 t=21s
+    epoch 2: loss 0.2434 val_ap 0.9464 val_f1 0.9592 t=47s
+    epoch 3: loss 0.2162 val_ap 0.9558 val_f1 0.9595 t=66s
+    epoch 4: loss 0.2064 val_ap 0.9618 val_f1 0.9599 t=84s
+    epoch 5: loss 0.2000 val_ap 0.9647 val_f1 0.9599 t=101s
+    epoch 6: loss 0.1967 val_ap 0.9691 val_f1 0.9609 t=116s
+    epoch 7: loss 0.1939 val_ap 0.9660 val_f1 0.9607 t=133s
+    epoch 8: loss 0.1921 val_ap 0.9659 val_f1 0.9604 t=149s
+    epoch 9: loss 0.1895 val_ap 0.9670 val_f1 0.9605 t=165s
+  E-GraphSAGE seed=1153: F1=0.9756 AUC=0.9925 AP=0.9876 time=165s
+[16:32:23] GAT seed 1153
+    epoch 1: loss 0.5704 val_ap 0.9213 val_f1 0.9553 t=19s
+    epoch 2: loss 0.2482 val_ap 0.9371 val_f1 0.9513 t=37s
+    epoch 3: loss 0.2204 val_ap 0.9426 val_f1 0.9574 t=55s
+    epoch 4: loss 0.2114 val_ap 0.9474 val_f1 0.9581 t=72s
+    epoch 5: loss 0.2065 val_ap 0.9491 val_f1 0.9578 t=88s
+    epoch 6: loss 0.2030 val_ap 0.9554 val_f1 0.9574 t=106s
+    epoch 7: loss 0.2007 val_ap 0.9536 val_f1 0.9575 t=123s
+    epoch 8: loss 0.1986 val_ap 0.9487 val_f1 0.9586 t=141s
+    epoch 9: loss 0.1963 val_ap 0.9497 val_f1 0.9586 t=160s
+  GAT seed=1153: F1=0.9745 AUC=0.9851 AP=0.9768 time=160s
+[16:35:57] MV-IDGL-style (4 views) seed 1153
+    epoch 1: loss 0.6317 val_ap 0.9218 val_f1 0.9507 t=46s
+    epoch 2: loss 0.2673 val_ap 0.9490 val_f1 0.9589 t=96s
+    epoch 3: loss 0.2268 val_ap 0.9496 val_f1 0.9589 t=138s
+    epoch 4: loss 0.2165 val_ap 0.9499 val_f1 0.9584 t=180s
+    epoch 5: loss 0.2100 val_ap 0.9514 val_f1 0.9586 t=224s
+    epoch 6: loss 0.2050 val_ap 0.9532 val_f1 0.9594 t=269s
+    epoch 7: loss 0.2010 val_ap 0.9602 val_f1 0.9598 t=315s
+    epoch 8: loss 0.1980 val_ap 0.9599 val_f1 0.9601 t=359s
+    epoch 9: loss 0.1953 val_ap 0.9600 val_f1 0.9610 t=408s
+    epoch 10: loss 0.1931 val_ap 0.9636 val_f1 0.9614 t=453s
+    epoch 11: loss 0.1918 val_ap 0.9605 val_f1 0.9611 t=496s
+    epoch 12: loss 0.1897 val_ap 0.9619 val_f1 0.9610 t=541s
+    epoch 13: loss 0.1881 val_ap 0.9598 val_f1 0.9603 t=598s
+  MV-IDGL-style (4 views) seed=1153: F1=0.9793 AUC=0.9948 AP=0.9892 time=598s
